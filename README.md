@@ -7,7 +7,7 @@
 
 ## What you need
 
-- You need a Windows computer or a Mac, and Python 3, which is free at python.org. You also need the files of your own copy of the game. There are no game files in here.
+- You need a Windows computer or a Mac, and Python 3, which is free at [python.org](https://www.python.org/). You also need the files of your own copy of the game. There are no game files in here.
 - The first time you start it, it asks if it may download a few free helpers. That needs the internet and only happens once.
 - The three free helpers needed are ffmpeg, NumPy and Pillow and this tool downloads them on its own into the folder that the tool operates out of, so they can easily be deleted after use.
 
