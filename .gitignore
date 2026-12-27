@@ -1,0 +1,18 @@
+# made by make_zip.py, and the zip when it is unpacked here
+*.zip
+/Wind-Waker-MP4-THP-Converter*/
+
+# the helpers that get downloaded
+program files/needed/
+__pycache__/
+
+# movies
+*.thp
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.part
+
+._*
+.DS_Store
