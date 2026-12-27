@@ -2,6 +2,7 @@
 
 - This is a little converter for the pre-rendered cutscenes of The Legend of Zelda: The Wind Waker for the GameCube. These are movies, not scenes that the game plays with its own characters.
 - It turns a normal movie file into a .thp file, which is the kind of movie the game can play. You can make the movie in Blender or in any other program. It takes mp4, mov, mkv, avi and most other movie files, with their sound.
+- There are only two prerendered thp movies in the game: the intro tapestry and the credits at the end. The rest of the in game cutscenes are STB.
 - For the cutscenes that the game plays with its own characters, there is the [WW-STB-Cutscene-Editor](https://github.com/Divinakra140/WW-STB-Cutscene-Editor).
 
 ## What you need
